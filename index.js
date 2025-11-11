@@ -8,5 +8,11 @@ function isPrime(num) {
     return true;
 }
 
+function evenOdd(num) {
+    return num % 2 === 0;
+}
+
 console.log(isPrime(7)); // true
 console.log(isPrime(10)); // false
+console.log(evenOdd(4)); // true
+console.log(evenOdd(5)); // false
